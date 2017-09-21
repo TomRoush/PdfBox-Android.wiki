@@ -1,1 +1,1 @@
-Welcome to the PdfBox-Android wiki! It's library for android application to generate pdf 
+Welcome to the PdfBox-Android wiki! It's library for android application to generate PDF, convert PDF to image and strip text from PDFs 
